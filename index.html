@@ -130,22 +130,25 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:var(--soft);color:var
 </div></section>
 
 <style>
-.ctab{width:100%;max-width:760px;border-collapse:collapse;font-size:16.5px}
-.ctab th{text-align:left;background:var(--leaf);padding:10px 14px;font-weight:600}
-.ctab td{padding:11px 14px;border-bottom:1px solid var(--line)}
-.ctab td:first-child{color:var(--red);font-weight:600;white-space:nowrap;width:9.5em}
+.levels{display:grid;gap:34px}
+.levels h3{font-size:24px;margin-bottom:14px;color:var(--mute)}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
+.course{border-top:4px solid var(--red);padding-top:14px}
+.course h4{font:800 26px/1.1 "Sofia Sans Condensed","Noto Sans TC",sans-serif;margin:0}
 </style>
 <section id="teaching"><div class="wrap">
 <h2>Teaching 授課課程</h2>
-<table class="ctab">
-<thead><tr><th>Course code</th><th>Course name</th></tr></thead>
-<tbody>
-<tr><td>CS379 / IN303</td><td>Embedded System Design and Practice</td></tr>
-<tr><td>CS378 / IN320</td><td>Introduction to VLSI Design</td></tr>
-<tr><td>CS661</td><td>Special Topics on VLSI Verification</td></tr>
-<tr><td>CS616 / CB570</td><td>Advanced Computer Architecture</td></tr>
-<tr><td>CS153 / IN113</td><td>Circuit Theory</td></tr>
-</tbody></table>
+<div class="levels">
+<div><h3>Undergraduate 大學部</h3><div class="courses">
+ <div class="course"><h4>Circuit Theory</h4></div>
+ <div class="course"><h4>Embedded System Design and Practice</h4></div>
+ <div class="course"><h4>Introduction to VLSI Design</h4></div>
+</div></div>
+<div><h3>Graduate 研究所</h3><div class="courses">
+ <div class="course"><h4>Advanced Computer Architecture</h4></div>
+ <div class="course"><h4>Special Topics on VLSI Verification</h4></div>
+</div></div>
+</div>
 </div></section>
 
 <style>
