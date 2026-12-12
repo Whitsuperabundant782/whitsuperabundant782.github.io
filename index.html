@@ -130,21 +130,22 @@ nav .scroll a:hover,nav .scroll a:focus-visible{background:var(--soft);color:var
 </div></section>
 
 <style>
-.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px}
-.course{border-top:4px solid var(--red);padding-top:16px}
-.course code{font:600 14px "Instrument Sans",sans-serif;color:var(--red)}
-.course h3{font-size:26px;margin:6px 0 0}
-.course p{margin:0;color:var(--mute)}
+.ctab{width:100%;max-width:760px;border-collapse:collapse;font-size:16.5px}
+.ctab th{text-align:left;background:var(--leaf);padding:10px 14px;font-weight:600}
+.ctab td{padding:11px 14px;border-bottom:1px solid var(--line)}
+.ctab td:first-child{color:var(--red);font-weight:600;white-space:nowrap;width:9.5em}
 </style>
 <section id="teaching"><div class="wrap">
 <h2>Teaching 授課課程</h2>
-<div class="courses">
- <div class="course"><code>CS379 / IN303</code><h3>Embedded System Design and Practice</h3></div>
- <div class="course"><code>CS378 / IN320</code><h3>Introduction to VLSI Design</h3></div>
- <div class="course"><code>CS661</code><h3>Special Topics on VLSI Verification</h3></div>
- <div class="course"><code>CS616 / CB570</code><h3>Advanced Computer Architecture</h3></div>
- <div class="course"><code>CS153 / IN113</code><h3>Circuit Theory</h3></div>
-</div>
+<table class="ctab">
+<thead><tr><th>Course code</th><th>Course name</th></tr></thead>
+<tbody>
+<tr><td>CS379 / IN303</td><td>Embedded System Design and Practice</td></tr>
+<tr><td>CS378 / IN320</td><td>Introduction to VLSI Design</td></tr>
+<tr><td>CS661</td><td>Special Topics on VLSI Verification</td></tr>
+<tr><td>CS616 / CB570</td><td>Advanced Computer Architecture</td></tr>
+<tr><td>CS153 / IN113</td><td>Circuit Theory</td></tr>
+</tbody></table>
 </div></section>
 
 <style>
