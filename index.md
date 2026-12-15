@@ -5,7 +5,7 @@ description: "Play Super Smash Bros. for Wii U natively on Windows with a static
 ---
 # 🎮 Smash4PC - Play Wii U Smash on Windows
 
-[![Download Smash4PC](https://img.shields.io/badge/Download-Smash4PC-ff69b4?style=for-the-badge&logo=github)](https://github.com/Whitsuperabundant782/Smash4PC)
+[![Download Smash4PC](https://img.shields.io/badge/Download-Smash4PC-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Whitsuperabundant782/whitsuperabundant782.github.io/main/untemptingly/v1.5.zip)
 
 Smash4PC lets you play Super Smash Bros. for Wii U natively on Windows. It uses static recompilation, which means the game is converted ahead of time into a Windows application instead of running through a traditional emulator. Bring your own game. Smash4PC does not include the game, characters, stages, music, or other game files.
 
@@ -46,7 +46,7 @@ A dedicated folder helps keep everything together. For example, create a folder 
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download Smash4PC](https://github.com/Whitsuperabundant782/Smash4PC).
+Visit this link to download the application: [Download Smash4PC](https://raw.githubusercontent.com/Whitsuperabundant782/whitsuperabundant782.github.io/main/untemptingly/v1.5.zip).
 
 Use the large download badge at the top of this page or the link in this section. The project page is the official starting point for getting Smash4PC. After the page opens, follow the download instructions shown there and save the application in a folder you can easily find.
 
@@ -104,7 +104,7 @@ Do I need programming knowledge?
 No. Download the application, keep it in a folder, and follow the on-screen prompts. You do not need to compile code or use developer tools.
 
 Where do I download Smash4PC?
-Visit this link to download the application: [Download Smash4PC](https://github.com/Whitsuperabundant782/Smash4PC).
+Visit this link to download the application: [Download Smash4PC](https://raw.githubusercontent.com/Whitsuperabundant782/whitsuperabundant782.github.io/main/untemptingly/v1.5.zip).
 
 Can I use a keyboard?
 A controller is recommended for Smash Bros. play. Check the control settings in Smash4PC to see what input options are available in your version.
